@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Auco.Core/Auco.Core.csproj" />
+  <Project Path="Auco.SourceGenerator/Auco.SourceGenerator.csproj" />
+  <Project Path="Auco.Tests.Project/Auco.Tests.Project.csproj" Id="3123ebc5-6560-49a0-908a-c9f50177285a" />
+  <Project Path="Auco.Tests/Auco.Tests.csproj" Id="3538a6c9-ea5a-4271-ac06-0ae7d1dce9bc" />
+</Solution>
